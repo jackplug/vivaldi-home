@@ -21,6 +21,11 @@
   ],
   "facebook": [
     {
+      "text": "💡 VÝPADEK VĚREJNÉHO OSVĚTLENÍ  💡 Evidujeme nefunkční veřejné osvětlení v ulicích Karla Čapka, Palackého, Faltusova, v části ulice Husova, dále v ...",
+      "link": "https://www.facebook.com/1107998102131973/posts/1131962243068892",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
       "text": "Dnes společně zahájíme adventní čas během Rozsvícení vánočního stromu v Zelenči Přijďte si užít příjemnou předvánoční atmosféru, potkat sousedy a...",
       "link": "https://www.facebook.com/1107998102131973/posts/1130321743232942",
       "date": "Sun, 29 Nov 2026"
@@ -29,14 +34,34 @@
       "text": "Adventní čas začíná již tuto neděli a my bychom vám rádi připomněli adventní akce 👇 Tou první je Adventní tvoření pro seniory které se bude konat...",
       "link": "https://www.facebook.com/1107998102131973/posts/1126559196942530",
       "date": "Wed, 25 Nov 2026"
-    },
-    {
-      "text": "DĚKUJEME VŠEM, KTEŘÍ POMOHLI 🫶 Na přípravu nebylo moc času, ale vy jste nás svou ochotou pomoci opravdu mile překvapili!  Do sbírky oblečení pro ...",
-      "link": "https://www.facebook.com/1107998102131973/posts/1120896517508798",
-      "date": "Mon, 23 Nov 2026"
     }
   ],
   "news": [
+    {
+      "title": "German president to meet Czech leaders on farewell visit to Prague",
+      "link": "https://english.radio.cz/german-president-meet-czech-leaders-farewell-visit-prague-8904035",
+      "meta": "Radio Prague • Tue, 01 Dec 2026"
+    },
+    {
+      "title": "Czechia seeks EU defence loan for projects worth over CZK 56 billion",
+      "link": "https://english.radio.cz/czechia-seeks-eu-defence-loan-projects-worth-over-czk-56-billion-8904031",
+      "meta": "Radio Prague • Mon, 30 Nov 2026"
+    },
+    {
+      "title": "President Pavel: Czechia should maintain close ties with Israel while criticising unacceptable actions",
+      "link": "https://english.radio.cz/president-pavel-czechia-should-maintain-close-ties-israel-while-criticising-8904030",
+      "meta": "Radio Prague • Mon, 30 Nov 2026"
+    },
+    {
+      "title": "ČEZ to complete first transfers of subsidiaries to new ČEZ Energy company",
+      "link": "https://english.radio.cz/cez-complete-first-transfers-subsidiaries-new-cez-energy-company-8904029",
+      "meta": "Radio Prague • Mon, 30 Nov 2026"
+    },
+    {
+      "title": "Filip Turek fined over court-ordered apology to environmental group",
+      "link": "https://english.radio.cz/filip-turek-fined-over-court-ordered-apology-environmental-group-8904012",
+      "meta": "Radio Prague • Mon, 30 Nov 2026"
+    },
     {
       "title": "President Pavel openly clashes with government, Prague exhibition explores Mickey Mouse",
       "link": "https://english.radio.cz/president-pavel-openly-clashes-government-prague-exhibition-explores-mickey-8904009",
@@ -51,32 +76,7 @@
       "title": "FM Macinka welcomes Vox’s success in Spanish elections",
       "link": "https://english.radio.cz/fm-macinka-welcomes-voxs-success-spanish-elections-8903980",
       "meta": "Radio Prague • Mon, 30 Nov 2026"
-    },
-    {
-      "title": "Rosice cold-water swimmers enjoy the first polar bear dip in icy Zátoka",
-      "link": "https://english.radio.cz/rosice-cold-water-swimmers-enjoy-first-polar-bear-dip-icy-zatoka-8903966",
-      "meta": "Radio Prague • Mon, 30 Nov 2026"
-    },
-    {
-      "title": "President Pavel openly clashes with government on defense policy",
-      "link": "https://english.radio.cz/president-pavel-openly-clashes-government-defense-policy-8903959",
-      "meta": "Radio Prague • Mon, 30 Nov 2026"
-    },
-    {
-      "title": "Czech airports to receive anti-drone defence systems",
-      "link": "https://english.radio.cz/czech-airports-receive-anti-drone-defence-systems-8903958",
-      "meta": "Radio Prague • Mon, 30 Nov 2026"
-    },
-    {
-      "title": "Weather",
-      "link": "https://english.radio.cz/weather-8903956",
-      "meta": "Radio Prague • Mon, 30 Nov 2026"
-    },
-    {
-      "title": "Czech household debt rises to CZK 2.8 trillion",
-      "link": "https://english.radio.cz/czech-household-debt-rises-czk-28-trillion-8903947",
-      "meta": "Radio Prague • Mon, 30 Nov 2026"
     }
   ],
-  "updated": "2026-11-30 14:14 UTC"
+  "updated": "2026-12-01 04:46 UTC"
 }
