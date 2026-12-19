@@ -21,6 +21,11 @@
   ],
   "facebook": [
     {
+      "text": "♻️ Odpad a poplatky v roce 2027 Od 1. ledna 2027 přecházíme na nový systém svozu a zpoplatnění směsného komunálního odpadu. A přinášíme hned něko...",
+      "link": "https://www.facebook.com/1107998102131973/posts/1152352734363176",
+      "date": "Fri, 18 Dec 2026"
+    },
+    {
       "text": "V Zelenči nastala pravá předvánoční atmosféra - po menší pauze se vrátila Zelenečská akademie, tentokrát s významnou českou etnografkou a histori...",
       "link": "https://www.facebook.com/1107998102131973/posts/1150246867907096",
       "date": "Wed, 16 Dec 2026"
@@ -29,14 +34,14 @@
       "text": "💧 ODEČTY SPOTŘEBY VODY 2026 Blíží se konec roku a s ním i pravidelné odečty spotřeby vody. Stav vašeho vodoměru můžete nahlásit v termínu od 15. ...",
       "link": "https://www.facebook.com/1107998102131973/posts/1148815504716899",
       "date": "Tue, 15 Dec 2026"
-    },
-    {
-      "text": "V rámci projektu rozšíření našeho hřbitova probíhá také rekonstrukce smuteční síně. Její interiér prochází výraznou proměnou a díky novým klenbám...",
-      "link": "https://www.facebook.com/1107998102131973/posts/1147543654844084",
-      "date": "Mon, 14 Dec 2026"
     }
   ],
   "news": [
+    {
+      "title": "Munich 1938: Beyond the familiar narrative of betrayal",
+      "link": "https://english.radio.cz/munich-1938-beyond-familiar-narrative-betrayal-8905364",
+      "meta": "Radio Prague • Sat, 19 Dec 2026"
+    },
     {
       "title": "Average Czech slightly overweight with BMI on rise, survey finds",
       "link": "https://english.radio.cz/average-czech-slightly-overweight-bmi-rise-survey-finds-8905708",
@@ -71,12 +76,7 @@
       "title": "Weather forecast",
       "link": "https://english.radio.cz/weather-forecast-8905697",
       "meta": "Radio Prague • Sat, 19 Dec 2026"
-    },
-    {
-      "title": "Betrayal in Bohemia: the road to Munich",
-      "link": "https://english.radio.cz/betrayal-bohemia-road-munich-8905335",
-      "meta": "Radio Prague • Sat, 19 Dec 2026"
     }
   ],
-  "updated": "2026-12-19 15:41 UTC"
+  "updated": "2026-12-19 19:19 UTC"
 }
