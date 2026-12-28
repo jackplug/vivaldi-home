@@ -21,6 +21,11 @@
   ],
   "facebook": [
     {
+      "text": "⚠️ UPOZORNĚNÍ NA KONÁNÍ HONU Myslivecké sdružení Zeleneč v úterý 29. prosince 2026 v dopoledních hodinách pořádá  hon v těchto lokalitách: 📍 od M...",
+      "link": "https://www.facebook.com/1107998102131973/posts/1160780223520427",
+      "date": "Sun, 27 Dec 2026"
+    },
+    {
       "text": "🎄 Kam s vánočním odpadem Vánoce jsou svátky hojnosti, bohužel i hojnosti odpadu. Připomeňme si, kam s ním správně naložit. 🎁 Balicí papír – běžný...",
       "link": "https://www.facebook.com/1107998102131973/posts/1160749156856867",
       "date": "Sat, 26 Dec 2026"
@@ -29,14 +34,14 @@
       "text": "Přejeme vám krásné a pohodové Vánoce plné radosti, klidu a společných chvil s těmi, na kterých vám záleží 🍀 (Feed generated with FetchRSS )",
       "link": "https://www.facebook.com/1107998102131973/posts/1158508137080969",
       "date": "Thu, 24 Dec 2026"
-    },
-    {
-      "text": "Letošní Vánoční koledování v Zelenči je za námi 🎶 Děkujeme všem, kteří jste si přišli zazpívat a užít si společně předvečer Štědrého dne 🍀 (Feed ...",
-      "link": "https://www.facebook.com/reel/2275695663008882/",
-      "date": "Wed, 23 Dec 2026"
     }
   ],
   "news": [
+    {
+      "title": "12-year-old girl gives birth at Znojmo Hospital",
+      "link": "https://english.radio.cz/12-year-old-girl-gives-birth-znojmo-hospital-8906231",
+      "meta": "Radio Prague • Mon, 28 Dec 2026"
+    },
     {
       "title": "News, Operation Anthropoid, new book of historic posters Visit Czechoslovakia!, trip to Prague's Lesser Town",
       "link": "https://english.radio.cz/news-operation-anthropoid-new-book-historic-posters-visit-czechoslovakia-trip-8906215",
@@ -71,12 +76,7 @@
       "title": "Donio fundraising platform warns donors of possible data leak at payment provider",
       "link": "https://english.radio.cz/donio-fundraising-platform-warns-donors-possible-data-leak-payment-provider-8906184",
       "meta": "Radio Prague • Mon, 28 Dec 2026"
-    },
-    {
-      "title": "People in Czechia increasingly successful in discrimination lawsuits",
-      "link": "https://english.radio.cz/people-czechia-increasingly-successful-discrimination-lawsuits-8906182",
-      "meta": "Radio Prague • Mon, 28 Dec 2026"
     }
   ],
-  "updated": "2026-12-28 13:55 UTC"
+  "updated": "2026-12-28 23:40 UTC"
 }
