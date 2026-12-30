@@ -21,6 +21,11 @@
   ],
   "facebook": [
     {
+      "text": "💡 PŘIPOMÍNÁME 2 DŮLEŽITÉ INFORMACE💡 💧 Do 31. prosince je nutné provést odečet stavu vodoměru - hlavního i podružného. Jak na to se se dozvíte zde...",
+      "link": "https://www.facebook.com/1107998102131973/posts/1163611339903982",
+      "date": "Tue, 29 Dec 2026"
+    },
+    {
       "text": "⚠️ UPOZORNĚNÍ NA KONÁNÍ HONU Myslivecké sdružení Zeleneč v úterý 29. prosince 2026 v dopoledních hodinách pořádá  hon v těchto lokalitách: 📍 od M...",
       "link": "https://www.facebook.com/1107998102131973/posts/1160780223520427",
       "date": "Sun, 27 Dec 2026"
@@ -29,14 +34,14 @@
       "text": "🎄 Kam s vánočním odpadem Vánoce jsou svátky hojnosti, bohužel i hojnosti odpadu. Připomeňme si, kam s ním správně naložit. 🎁 Balicí papír – běžný...",
       "link": "https://www.facebook.com/1107998102131973/posts/1160749156856867",
       "date": "Sat, 26 Dec 2026"
-    },
-    {
-      "text": "Přejeme vám krásné a pohodové Vánoce plné radosti, klidu a společných chvil s těmi, na kterých vám záleží 🍀 (Feed generated with FetchRSS )",
-      "link": "https://www.facebook.com/1107998102131973/posts/1158508137080969",
-      "date": "Thu, 24 Dec 2026"
     }
   ],
   "news": [
+    {
+      "title": "Czechia beat Switzerland to secure third straight win at World Juniors",
+      "link": "https://english.radio.cz/czechia-beat-switzerland-secure-third-straight-win-world-juniors-8906340",
+      "meta": "Radio Prague • Tue, 29 Dec 2026"
+    },
     {
       "title": "Dozens protest outside US Embassy in Prague over strikes on Cuba",
       "link": "https://english.radio.cz/dozens-protest-outside-us-embassy-prague-over-strikes-cuba-8906333",
@@ -71,12 +76,7 @@
       "title": "Prague’s Žižkov TV tower switches laser beam from blue to green amid complaints",
       "link": "https://english.radio.cz/pragues-zizkov-tv-tower-switches-laser-beam-blue-green-amid-complaints-8906257",
       "meta": "Radio Prague • Tue, 29 Dec 2026"
-    },
-    {
-      "title": "US attack on Cuba evokes mixed reactions in Prague",
-      "link": "https://english.radio.cz/us-attack-cuba-evokes-mixed-reactions-prague-8906248",
-      "meta": "Radio Prague • Tue, 29 Dec 2026"
     }
   ],
-  "updated": "2026-12-29 20:54 UTC"
+  "updated": "2026-12-30 01:45 UTC"
 }
