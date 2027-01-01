@@ -21,6 +21,11 @@
   ],
   "facebook": [
     {
+      "text": "Milí Zelenečští, do nového roku vám přejeme především pevné zdraví, štěstí, pohodu a spoustu radosti. Ať je nadcházející rok plný hezkých okamžik...",
+      "link": "https://www.facebook.com/1107998102131973/posts/1166109429654173",
+      "date": "Thu, 31 Dec 2026"
+    },
+    {
       "text": "Už zítra společně přivítáme nový rok 2️⃣0️⃣2️⃣7️⃣ 🥂 Přejeme vám, ať si silvestrovské oslavy užijete v radostné a pohodové atmosféře, obklopeni sv...",
       "link": "https://www.facebook.com/1107998102131973/posts/1164646943133755",
       "date": "Wed, 30 Dec 2026"
@@ -29,14 +34,19 @@
       "text": "💡 PŘIPOMÍNÁME 2 DŮLEŽITÉ INFORMACE💡 💧 Do 31. prosince je nutné provést odečet stavu vodoměru - hlavního i podružného. Jak na to se se dozvíte zde...",
       "link": "https://www.facebook.com/1107998102131973/posts/1163611339903982",
       "date": "Tue, 29 Dec 2026"
-    },
-    {
-      "text": "⚠️ UPOZORNĚNÍ NA KONÁNÍ HONU Myslivecké sdružení Zeleneč v úterý 29. prosince 2026 v dopoledních hodinách pořádá  hon v těchto lokalitách: 📍 od M...",
-      "link": "https://www.facebook.com/1107998102131973/posts/1160780223520427",
-      "date": "Sun, 27 Dec 2026"
     }
   ],
   "news": [
+    {
+      "title": "Bedřich Smetana’s My Country: a symbol of Czech national identity",
+      "link": "https://english.radio.cz/bedrich-smetanas-my-country-a-symbol-czech-national-identity-8906291",
+      "meta": "Radio Prague • Fri, 01 Jan 2027"
+    },
+    {
+      "title": "Radio Prague's Monthly Quiz",
+      "link": "https://english.radio.cz/radio-pragues-monthly-quiz-8906308",
+      "meta": "Radio Prague • Fri, 01 Jan 2027"
+    },
     {
       "title": "Police seize 15,000 fireworks in Prague market inspection",
       "link": "https://english.radio.cz/police-seize-15000-fireworks-prague-market-inspection-8906498",
@@ -66,17 +76,7 @@
       "title": "Protest against US attack on Cuba held outside US Embassy in Prague",
       "link": "https://english.radio.cz/protest-against-us-attack-cuba-held-outside-us-embassy-prague-8906452",
       "meta": "Radio Prague • Thu, 31 Dec 2026"
-    },
-    {
-      "title": "President Pavel and PM Babiš to meet for traditional New Year lunch next week",
-      "link": "https://english.radio.cz/president-pavel-and-pm-babis-meet-traditional-new-year-lunch-next-week-8906451",
-      "meta": "Radio Prague • Thu, 31 Dec 2026"
-    },
-    {
-      "title": "Czechia prepares for New Year’s Eve celebrations",
-      "link": "https://english.radio.cz/czechia-prepares-new-years-eve-celebrations-8906450",
-      "meta": "Radio Prague • Thu, 31 Dec 2026"
     }
   ],
-  "updated": "2026-12-31 23:48 UTC"
+  "updated": "2027-01-01 05:31 UTC"
 }
